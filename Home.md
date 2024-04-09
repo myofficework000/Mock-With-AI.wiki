@@ -22,3 +22,21 @@ Chong
 
 Tao
 ![image](https://github.com/myofficework000/Mock-With-AI/assets/51234843/469c82dd-a654-472c-8daf-3c344b0da60c)
+
+
+
+Feature implementation 
+
+
+Speech to text and vice versa Rnd & impl
+https://github.com/ndenicolais/SpeechAndText
+
+
+Integrate chat gpt api
+https://github.com/ahmedelbagory332/Compose-ChatApp
+https://github.com/esafirm/compose-ai-chat
+https://github.com/KaushalVasava/GeminiAI
+
+
+Animation with Video in android based on content
+- Later phase Tao do some rnd how to run a video in compose
